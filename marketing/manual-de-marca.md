@@ -28,3 +28,4 @@
 - logotipo, colores, tipografía 
 
 
+![Diagrama del proyecto](./imagenes/diagrama.png)
