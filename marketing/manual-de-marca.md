@@ -26,27 +26,48 @@ Nuestro buyer persona se encuentra detallado en:
 ---
 ## Posicionamiento y propuesta de valor: 
 
-- Qué los hace únicos frente a la competencia
+- En Musila nos preocupamos por que cada autor conserve sus derechos, protegemos los derechos de autor, además toda transacción en Musila es trazable y garantiza la legalidad, para generar confianza tanto para los compradores como para los vendedores.  
+---
+
 
 ## Identidad verbal (Voz y tono) 
 
-## Tono de voz: 
-- Cómo suena la marca (ej. cercana, disruptiva, técnica, empática).
+### Tono de voz: 
+- Musila es divertida, alegre y confiable
+### Arquetipo de la marca
 
-## Mensajes clave: 
-- El pitch de una línea, el elevator pitch y frases institucionales.
+- **70 % El Cuidador** → Protección. Cálido, paciente y tranquilizador.
+- **30 % El Creador** → Creación. Imaginativo, expresivo y original.
+
+### Mensajes clave: 
+- Plataforma especializada en el descubrimiento y la comercialización de canciones inéditas.
 
 ---
 
 ## Identidad visual: El Logotipo
 
+### Paleta de colores
 
-| Versión | Color del logo | Fondo de muestra |
+| Muestra | Hex | Uso |
 |---|---|---|
-| Negro | Negro | Blanco |
-| Blanco | Blanco | Negro |
-| Color principal | Rojo `#EC0B0B` | Blanco |
-| Color secundario | Crema `#F2F4CB` | Blanco |
+| Rojo | `#EC0B0B` | Color principal |
+| Crema | `#F2F4CB` | Color secundario |
+| verde | `#14342B` | Color alternativo |
+
+### Tipografías
+
+| Tipografía | Uso |
+|---|---|
+| **Oswald** | Título principal y logotipo |
+| **Caveat** | Display o subtítulo |
+| **Roboto** | Texto de párrafo: clara, legible y con la voz de la marca |
+
+Ejemplo de jerarquía:
+
+- **TÍTULO PRINCIPAL** — Oswald
+- *Display o subtítulo* — Caveat
+- Así se ve un párrafo con la tipografía de texto: clara, legible y con tu voz. — Roboto
+
 - los recursos visuales como favicon, el logotipo y sus variantes se encuentra en [Ver recursos](/marketing/logos/)
 
 ---
