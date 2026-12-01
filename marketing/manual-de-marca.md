@@ -95,7 +95,7 @@ Estos documentos contienen el detalle de cada buyer persona. No se deben inferir
 
 ### 5.1 Posicionamiento
 
-Musila es una plataforma especializada en el descubrimiento y la comercialización de canciones inéditas, que conecta a compositores con intérpretes y productores musicales.
+Musila es una plataforma especializada para descubrir y comercializar canciones inéditas, que conecta a compositores con intérpretes y productores musicales.
 
 ### 5.2 Propuesta de valor
 
@@ -108,7 +108,7 @@ Musila busca generar confianza entre quienes ofrecen y quienes buscan canciones 
 
 ### 5.3 Mensaje central
 
-> Plataforma especializada en el descubrimiento y la comercialización de canciones inéditas.
+> Plataforma especializada para descubrir y comercializar canciones inéditas.
 
 ## 6. Identidad verbal
 
@@ -169,7 +169,7 @@ Para utilizar estos recursos, se deben consultar los archivos originales de esa 
 
 Al generar textos, conceptos, piezas o recomendaciones para Musila, el agente debe aplicar estas reglas:
 
-1. **Mantener el foco de marca:** presentar a Musila como una plataforma especializada en el descubrimiento y la comercialización de canciones inéditas.
+1. **Mantener el foco de marca:** presentar a Musila como una plataforma especializada para descubrir y comercializar canciones inéditas.
 2. **Respetar a los creadores:** comunicar que las obras pertenecen a sus compositores y que el respeto por los derechos de autor es prioritario.
 3. **Priorizar la confianza:** destacar, cuando sea pertinente, la protección de las obras, la trazabilidad y los acuerdos con respaldo legal.
 4. **Reconocer a los tres públicos:** considerar a compositores, intérpretes y productores musicales como públicos de la plataforma.
@@ -179,6 +179,8 @@ Al generar textos, conceptos, piezas o recomendaciones para Musila, el agente de
 8. **No inventar atributos:** no agregar funcionalidades, procesos legales, certificaciones, resultados, garantías específicas o políticas que no estén documentados.
 9. **Consultar las fuentes complementarias:** para construir mensajes dirigidos a un público específico, consultar el buyer persona correspondiente.
 10. **No confundir aspiraciones con evidencia operativa:** el manual expresa el compromiso de Musila con la protección y la legalidad, pero no describe aquí los procedimientos, tecnologías o mecanismos concretos que las implementan.
+11. **El logo principal es de color rojo** 
+
 
 ## 9. Información no especificada en este manual
 
@@ -192,6 +194,3 @@ Los siguientes aspectos no están definidos en el documento fuente. Un agente no
 - Procedimientos técnicos, jurídicos u operativos que respaldan la protección de obras y la trazabilidad de las transacciones.
 - Detalle de los perfiles de buyer persona, que se encuentra en los documentos enlazados en la sección 4.1.
 
-## 10. Fuente y alcance
-
-Este documento reorganiza y normaliza el contenido del archivo original `manual-de-marca.md`. Se corrigieron errores ortográficos y se mejoró la redacción y jerarquía de la información, sin incorporar investigación externa ni definir nuevas características de producto.
